@@ -1,0 +1,13 @@
+# Binários Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Cache Go
+*.out
+
+# Config local
+.env
